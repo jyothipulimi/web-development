@@ -1,0 +1,40 @@
+body {
+    background: whitesmoke;
+}
+
+h1 {
+    text-align: center;
+    margin-top: 200px;
+}
+
+form {
+    background: white;
+    margin: 3em auto;
+    margin-top: 50px;
+    padding: 1em;
+
+    width: 400px;
+
+    border-radius: 3px;
+
+    box-shadow: 0 0 10px gray;
+}
+
+form input {
+    width: 100%;
+    box-sizing: border-box;
+    margin: 10px 0;
+    padding: 10px;
+}
+
+form input[type="submit"] {
+    background: black;
+    color: white;
+    cursor: pointer;
+    transition: .3s;
+}
+
+form input[type="submit"]:hover {
+    background: blue;
+    color: black;
+}

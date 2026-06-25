@@ -1,0 +1,42 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background: #fc6519;
+    font-family: sans-serif;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+
+    padding: 1em;
+}
+
+.navbar a {
+    text-decoration: none;
+    color: white;
+    padding: 1em 1.5em;
+    border-radius: 15px;
+}
+.navbar > a {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 1em;
+}
+
+.navbar nav .get-app {
+    border: 1px solid white;
+}
+
+.navbar nav a:last-child {
+    background: black;
+}
+
+
+
